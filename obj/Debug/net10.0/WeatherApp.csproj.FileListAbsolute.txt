@@ -12,3 +12,4 @@ C:\Users\joaos\Learning Project\C#\WeatherApp\obj\Debug\net10.0\refint\WeatherAp
 C:\Users\joaos\Learning Project\C#\WeatherApp\obj\Debug\net10.0\WeatherApp.pdb
 C:\Users\joaos\Learning Project\C#\WeatherApp\obj\Debug\net10.0\WeatherApp.genruntimeconfig.cache
 C:\Users\joaos\Learning Project\C#\WeatherApp\obj\Debug\net10.0\ref\WeatherApp.dll
+C:\Users\joaos\Learning Project\C#\WeatherApp\obj\Debug\net10.0\WeatherApp.sourcelink.json
